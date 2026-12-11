@@ -9,11 +9,12 @@
 ## Our mission
 > Build the most trustworthy public-record ecosystem in America—where data providers are respected, the public gets transparent truth, and contractors and service professionals earn real opportunities.
 
-## Our four pillars
-1. **Respect for the Individual.** Respect begins at home, with every person and persona inside the company, and extends to our data providers, our members and the public. Treat everyone as they wish to be treated, and approach every solution as if the need were your own.
-2. **Relentless Pursuit of Perfection.** Good enough never is. We celebrate breakthroughs today, then get back to work tomorrow to outgrow them. 99% finished is 100% not done. Don't just embrace change, be the change.
-3. **Deliver Real, Meaningful Solutions That Promote Mutual Success.** Data sources, the public and our members all do better when each of them does. When everybody wins, everybody wins.
-4. **Let the Data Tell the Story.** No Yelp games, no cherry-picking, no chasing a preferred answer. Disclose the math, keep every record, and study what doesn't hold up as closely as what does.
+## Our five pillars
+1. **Integrity Above All Else.** Integrity drives everything we do—not just when it's easy, but especially when it's difficult. The true test of integrity comes when making the most difficult decisions. There should never be a question or a dilemma as to what the right path is.
+2. **Respect for the Individual.** Respect begins at home, with every person and persona inside the company, and extends to our data providers, our members and the public. Treat everyone as they wish to be treated, and approach every solution as if the need were your own.
+3. **Relentless Pursuit of Perfection.** Good enough never is. We celebrate breakthroughs today, then get back to work tomorrow to outgrow them. 99% finished is 100% not done. Don't just embrace change, be the change.
+4. **Deliver Real, Meaningful Solutions That Promote Mutual Success.** Data sources, the public and our members all do better when each of them does. When everybody wins, everybody wins.
+5. **Let the Data Tell the Story.** No Yelp games, no cherry-picking, no chasing a preferred answer. Disclose the math, keep every record, and study what doesn't hold up as closely as what does.
 
 ## By the numbers
 
